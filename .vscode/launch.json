@@ -8,7 +8,7 @@
             "name": "g++.exe - 生成和调试活动文件",
             "type": "cppdbg",
             "request": "launch",
-            "program": "${workspaceFolder}/build/exe/test241016.exe",
+            "program": "${workspaceFolder}/build/bin/test241016.exe",
             "args": [],
             "stopAtEntry": false,
             "cwd": "C:\\Program Files\\mingw64\\bin",
