@@ -9,5 +9,5 @@ target_include_directories(test241016 PRIVATE
 target_link_libraries(test241016 line)
 
 set_target_properties(test241016 PROPERTIES
-    RUNTIME_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/exe
+    RUNTIME_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/bin
 )
